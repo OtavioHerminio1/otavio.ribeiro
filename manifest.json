@@ -1,0 +1,298 @@
+[
+ {
+  "post": 1,
+  "date": "21/12",
+  "type": "static",
+  "images": [
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N01.jpg"
+  ],
+  "caption": "Em 1º de janeiro de 2027, a CBS, contribuição federal da reforma tributária, passa a ser efetivamente cobrada e substitui PIS e Cofins.\n\nEm 2026 foi fase de testes: as notas passaram a destacar CBS (0,9%) e IBS (0,1%), valores compensados nas apurações de PIS e Cofins, sem aumento de carga.\n\nAgora a conversa muda de preparação para rotina. O cadastro de produtos e serviços, os parâmetros fiscais e a comunicação com os clientes estão prontos para a virada?\n\nSalve para consultar depois e compartilhe com quem cuida da área fiscal.\n\n#reformatributaria #cbs #contabilidade #contador #escritoriocontabil",
+  "sources": "Contábeis (contabeis.com.br/noticias/80809), CNN Brasil, Contadores CNT (27/07/2026), O Povo (01/01/2026).",
+  "check": "Confirmar no dia se o início da cobrança da CBS e as alíquotas de 2027 seguem como no cronograma oficial."
+ },
+ {
+  "post": 2,
+  "date": "23/12",
+  "type": "static",
+  "images": [
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N02.jpg"
+  ],
+  "caption": "Antes de qualquer software ou SPED, havia um método. Em 1494, Luca Pacioli reuniu na Summa de Arithmetica a técnica das partidas dobradas: todo lançamento tem um débito e um crédito, e a conta só fecha quando os dois lados batem.\n\nMais de cinco séculos depois, a lógica é a mesma. O que mudou foi o volume de dados, a velocidade e a quantidade de obrigações ao redor.\n\nBoas festas a quem fecha o ano com a conta batendo. Voltamos em janeiro.\n\n#historiadacontabilidade #partidasdobradas #contabilidade #contador #escritoriocontabil",
+  "sources": "Summa de Arithmetica, Geometria, Proportioni et Proportionalita (Veneza, 1494).",
+  "check": "Curiosidade histórica estável. Nada a conferir."
+ },
+ {
+  "post": 3,
+  "date": "04/01",
+  "type": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N03a.jpg",
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N03b.jpg",
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N03c.jpg",
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N03d.jpg"
+  ],
+  "caption": "Se 2026 foi o ano de testar, 2027 é o ano de operar. Reuni cinco mudanças que já estão em lei ou nas orientações da Receita e que mexem na rotina de quem trabalha com contabilidade:\n\n01 CBS passa a ser cobrada e substitui PIS e Cofins\n02 MEI com teto de R$ 110 mil e até 2 empregados\n03 IR 2027 com isenção até R$ 5 mil e imposto mínimo\n04 EFD Contribuições com descontinuação prevista\n05 CNPJ alfanumérico para novas inscrições\n\nAlgumas regulamentações ainda saem ao longo do ano. Salve este post e acompanhe por aqui.\n\nQual dessas mudanças mais pesa na sua rotina? Conta nos comentários.\n\n#reformatributaria #mei #irpf2027 #contabilidade #contador #escritoriocontabil",
+  "sources": "Contábeis, Jornal Contábil, Planalto (Lei 15.270/2025 e LC 238/2026), Receita Federal (CNPJ alfanumérico), CNT.",
+  "check": "Revisar se algum item mudou de regra ou data até 04/01."
+ },
+ {
+  "post": 4,
+  "date": "06/01",
+  "type": "static",
+  "images": [
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N04.jpg"
+  ],
+  "caption": "O teto anual de faturamento do MEI muda em 2027: de R$ 81 mil para R$ 110 mil, com previsão de R$ 140 mil em 2028. Quem abre o MEI em 2027 tem limite proporcional de R$ 9.166,67 por mês de atividade. A mesma lei permite até dois empregados.\n\nO aumento do teto, por si só, não altera o valor do DAS. Mas vale revisar os clientes que operavam perto do limite: o planejamento de faturamento muda.\n\nVocê já mapeou quais clientes MEI estavam no teto?\n\n#mei #microempreendedor #lc238 #contabilidade #contador #escritoriocontabil",
+  "sources": "Planalto (LC 238/2026), gov.br/memp (Teto do MEI), Econet Editora (30/10/2026), Jornal Contábil.",
+  "check": "O valor de R$ 140 mil em 2028 é condicionado à previsão orçamentária segundo a Econet. Reler a lei antes de postar."
+ },
+ {
+  "post": 5,
+  "date": "08/01",
+  "type": "static",
+  "images": [
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N05.jpg"
+  ],
+  "caption": "Quando o MEI começou, em 2009, o teto era de R$ 36 mil por ano. Passou a R$ 60 mil em 2012, a R$ 81 mil em 2018 e vai a R$ 110 mil em 2027. De R$ 36 mil para R$ 110 mil, são pouco mais de três vezes em 18 anos.\n\nO regime que nasceu para tirar autônomos da informalidade segue sendo uma das maiores portas de entrada do empreendedorismo no país.\n\nQual foi o teto que você mais viu clientes baterem?\n\n#mei #historia #contabilidade #contador #escritoriocontabil",
+  "sources": "Nubank Blog (A década do MEI), Jornal Contábil (teto de R$ 81 mil), Contadores CNT (2018), Planalto (LC 238/2026).",
+  "check": "Confirmar o ano de cada reajuste no texto das leis antes de postar."
+ },
+ {
+  "post": 6,
+  "date": "11/01",
+  "type": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N06a.jpg",
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N06b.jpg",
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N06c.jpg",
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N06d.jpg"
+  ],
+  "caption": "A declaração de 2027, com os rendimentos de 2026, é a primeira a mostrar o efeito completo da Lei 15.270/2025.\n\n• Isenção na fonte para quem ganha até R$ 5 mil por mês, em vigor desde janeiro de 2026\n• Redução parcial do imposto para quem recebe entre R$ 5 mil e R$ 7.350\n• Imposto mínimo para renda anual acima de R$ 600 mil\n• Retenção de 10% sobre dividendos acima de R$ 50 mil por mês, da mesma empresa para a mesma pessoa física\n\nAs regras e o prazo oficiais da declaração ainda serão divulgados pela Receita. Salve este post para comparar quando saírem.\n\nSeus clientes já perguntaram sobre o IR 2027?\n\n#irpf #imposto #irpf2027 #contabilidade #contador #escritoriocontabil",
+  "sources": "Planalto (Lei 15.270/2025), Rádio Bandeirantes, Contábeis, Serasa Experian, Investnews.",
+  "check": "Checar se a Receita já divulgou regras e prazo do IR 2027 antes de postar e ajustar o último slide."
+ },
+ {
+  "post": 7,
+  "date": "13/01",
+  "type": "static",
+  "images": [
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N07.jpg"
+  ],
+  "caption": "O Imposto de Renda brasileiro nasceu num dia 31 de dezembro. A Lei 4.625, sancionada em 31/12/1922 pelo presidente Arthur Bernardes, poucas horas antes da virada do ano, instituiu o tributo no artigo 31 da lei orçamentária de 1923.\n\nMais de um século depois, ele segue entre os temas que mais movimentam um escritório contábil no início de cada ano.\n\nVocê sabia dessa?\n\n#imposto #irpf #historia #contabilidade #contador #escritoriocontabil",
+  "sources": "Agência Senado, Receita Federal (livro História do Imposto de Renda no Brasil), Câmara dos Deputados (texto da Lei 4.625/1922), Contábeis.",
+  "check": "Curiosidade histórica estável. Nada a conferir."
+ },
+ {
+  "post": 8,
+  "date": "15/01",
+  "type": "static",
+  "images": [
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N08.jpg"
+  ],
+  "caption": "Uma das maiores simplificações do Simples Nacional é esta: em vez de pagar cada tributo separadamente, a empresa recolhe tudo em uma guia, o DAS. Dependendo da atividade, ela pode incluir IRPJ, CSLL, PIS, Cofins, IPI, ICMS, ISS e a CPP.\n\nPor isso a conferência do enquadramento e dos anexos faz tanta diferença no resultado do cliente.\n\nQual dessas siglas seus clientes mais confundem?\n\n#simplesnacional #das #contabilidade #contador #escritoriocontabil",
+  "sources": "Lei Complementar 123/2006 (Planalto), art. 13.",
+  "check": "Confirmar no texto vigente da LC 123 se algum tributo foi alterado na transição da reforma."
+ },
+ {
+  "post": 9,
+  "date": "18/01",
+  "type": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N09a.jpg",
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N09b.jpg",
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N09c.jpg",
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N09d.jpg"
+  ],
+  "caption": "O CNPJ ganhou letras. Desde 31 de julho de 2026, a Receita Federal emite CNPJ em formato alfanumérico para novas inscrições, mantendo os 14 caracteres. Quem já tem CNPJ numérico não precisa mudar nada.\n\nO ponto de atenção está nos sistemas: cadastros, validações, emissão de notas fiscais e integrações precisam reconhecer o novo formato. A chave Pix com CNPJ continua funcionando.\n\nSeu escritório já testou o cadastro de um CNPJ com letras?\n\n#cnpj #receitafederal #contabilidade #contador #escritoriocontabil",
+  "sources": "Receita Federal (perguntas e respostas), Agência Gov (03/07/2026 e 24/07/2026), Contadores CNT (20 perguntas e respostas), Contábeis.",
+  "check": "Verificar se a Receita atualizou o cronograma de emissão antes de postar."
+ },
+ {
+  "post": 10,
+  "date": "20/01",
+  "type": "static",
+  "images": [
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N10.jpg"
+  ],
+  "caption": "O Ato Conjunto RFB/CGIBS nº 5/2026 regulamentou o Programa Nacional de Conformidade Tributária para 2026. A ideia é alertar o contribuinte sobre omissões, inconsistências ou divergências nos documentos emitidos, permitindo a correção antes de medidas mais gravosas.\n\nCom autorização do contribuinte, as comunicações podem ser compartilhadas com o contador responsável pela conformidade fiscal, que também pode representar o cliente no processo de autorregularização. As entidades do setor destacaram que o ato não cria nova obrigação acessória.\n\nSeu escritório já pensou em como organizar esses avisos?\n\n#reformatributaria #conformidade #contabilidade #contador #escritoriocontabil",
+  "sources": "CFC, CRC-SP (12/08/2026), Fenacon (14/08/2026), IRIB, Diário Oficial da União (13/08/2026).",
+  "check": "O ato regulamenta o programa para 2026. Conferir se há regra equivalente para 2027 antes de postar."
+ },
+ {
+  "post": 11,
+  "date": "22/01",
+  "type": "static",
+  "images": [
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N11.jpg"
+  ],
+  "caption": "Duas palavras que a contabilidade usa todos os dias e que carregam uma ideia simples. Crédito vem do latim credere, que significa acreditar, confiar. Débito vem de debitum, aquilo que se deve.\n\nPor isso, nas partidas dobradas, cada operação tem os dois lados: o que se deve e o que se confia.\n\nTem outra palavra do dia a dia contábil que você gostaria de ver aqui?\n\n#curiosidades #contabilidade #contabilidade #contador #escritoriocontabil",
+  "sources": "Etimologia latina (credere, debitum).",
+  "check": "Curiosidade estável. Nada a conferir."
+ },
+ {
+  "post": 12,
+  "date": "25/01",
+  "type": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N12a.jpg",
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N12b.jpg",
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N12c.jpg",
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N12d.jpg"
+  ],
+  "caption": "A reforma tributária do consumo é uma transição longa, e o calendário ajuda a explicar o que está mudando em cada fase.\n\n2026: ano de teste, com CBS de 0,9% e IBS de 0,1%\n2027: CBS efetiva, extinção de PIS e Cofins, IPI a zero (exceto Zona Franca) e início do Imposto Seletivo\n2029 a 2032: redução gradual de ICMS e ISS, com o IBS crescendo\n2033: novo sistema completo\n\nO número de cerca de 28% de carga somada em 2033 é uma estimativa divulgada pelo comitê gestor estadual, não uma alíquota definida.\n\nSalve para consultar sempre que um cliente perguntar \"e quando isso vale?\".\n\n#reformatributaria #ibs #cbs #contabilidade #contador #escritoriocontabil",
+  "sources": "Contadores CNT (27/07/2026), Jornal Contábil (cronograma e ações em 2026), O Popular, Contábeis (cronograma até 2033), ABC do ABC.",
+  "check": "Conferir datas e percentuais no texto da LC 214/2025 e da EC 132/2023 antes de postar."
+ },
+ {
+  "post": 13,
+  "date": "27/01",
+  "type": "static",
+  "images": [
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N13.jpg"
+  ],
+  "caption": "Antes de poemas, leis ou cartas, o que se escreveu primeiro foi conta. Os registros escritos mais antigos que conhecemos, em tabletes de argila da Mesopotâmia, têm mais de cinco mil anos e serviam para controlar grãos, rebanhos e mercadorias.\n\nA contabilidade acompanha a escrita desde o começo. Registrar para lembrar, conferir e prestar contas é uma necessidade muito antiga.\n\nConhece outra curiosidade assim? Conta nos comentários.\n\n#historia #contabilidade #contabilidade #contador #escritoriocontabil",
+  "sources": "Registros arqueológicos de Uruk (Mesopotâmia), tabletes de argila de contabilidade.",
+  "check": "Curiosidade histórica estável. Opcional: incluir uma fonte acadêmica na legenda."
+ },
+ {
+  "post": 14,
+  "date": "29/01",
+  "type": "static",
+  "images": [
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N14.jpg"
+  ],
+  "caption": "Com a extinção da DIRF, as informações de retenções passaram a ser prestadas pelo eSocial e pela EFD-Reinf. Na prática, a Receita ganha um raio-x mensal das retenções, reduzindo o intervalo entre o fato gerador e a fiscalização.\n\nPara o escritório, o foco deixa de ser o fechamento anual e vira a integridade dos eventos enviados todos os meses.\n\nSeu fluxo de conferência mensal está redondo?\n\n#dirf #esocial #efdreinf #contabilidade #contador #escritoriocontabil",
+  "sources": "Jornal Contábil (Do anual para o mensal: a extinção da DIRF), Contábeis (Fim da DIRF).",
+  "check": "Confirmar o ano-calendário em que a DIRF deixou de ser exigida antes de citar datas."
+ },
+ {
+  "post": 15,
+  "date": "01/02",
+  "type": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N15a.jpg",
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N15b.jpg",
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N15c.jpg",
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N15d.jpg"
+  ],
+  "caption": "A tributação de dividendos virou assunto obrigatório na conversa com sócios.\n\n• Retenção de 10% quando uma mesma empresa paga mais de R$ 50 mil no mês a uma mesma pessoa física, sobre o valor total pago\n• Imposto mínimo anual para renda acima de R$ 600 mil, apurado pela primeira vez na declaração de 2027\n• A retenção funciona como antecipação\n• Dividendos de resultados apurados até 2025 ficaram fora da retenção\n\nPontos como o redutor aguardam regulamentação, e a lei é objeto de ações no STF. Vale acompanhar os desdobramentos.\n\nSeus clientes já ajustaram a política de distribuição de lucros?\n\n#dividendos #irpfm #lei15270 #contabilidade #contador #escritoriocontabil",
+  "sources": "Planalto (Lei 15.270/2025), Conjur, Contábeis, Taxgroup, Investnews, Receita Federal (Nota Cetad/Coest 134/2025).",
+  "check": "Esse tema muda rápido (regulamentação e STF). Reler as notícias do dia antes de postar."
+ },
+ {
+  "post": 16,
+  "date": "03/02",
+  "type": "static",
+  "images": [
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N16.jpg"
+  ],
+  "caption": "Em 27 de maio de 1946, o Decreto-Lei 9.295 criou o Conselho Federal de Contabilidade e os Conselhos Regionais, definiu as atribuições do contador e deu à profissão um regulamento próprio.\n\nA primeira reunião plenária do CFC aconteceu em 21 de agosto de 1946, no Rio de Janeiro. Hoje, o sistema CFC/CRCs fiscaliza e valoriza a profissão em todo o país.\n\nMarque um contador que você admira.\n\n#cfc #crc #historiadacontabilidade #contabilidade #contador #escritoriocontabil",
+  "sources": "Planalto (Decreto-Lei 9.295/1946), CFC (Conheça a história do sistema CFC/CRCs em 15 fatos).",
+  "check": "Curiosidade histórica estável. Nada a conferir."
+ },
+ {
+  "post": 17,
+  "date": "05/02",
+  "type": "static",
+  "images": [
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N17.jpg"
+  ],
+  "caption": "A EFD Contribuições, obrigação acessória ligada a PIS e Cofins, deve ser descontinuada em 2027, junto com a extinção desses tributos na reforma tributária. A informação consta do quadro divulgado pela Receita Federal sobre a nova sistemática fiscal.\n\nA escrituração segue válida para retificações e demandas judiciais. Já a EFD ICMS/IPI será mantida no novo modelo.\n\nO escritório já mapeou quais clientes ainda dependem da EFD Contribuições?\n\n#efdcontribuicoes #sped #contabilidade #contador #escritoriocontabil",
+  "sources": "Contábeis (74126), Contadores CNT (03/12/2025), Jornal Contábil, AMDJus.",
+  "check": "Confirmar se a Receita publicou ato oficial de descontinuação antes de postar."
+ },
+ {
+  "post": 18,
+  "date": "15/02",
+  "type": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N18a.jpg",
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N18b.jpg",
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N18c.jpg",
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N18d.jpg"
+  ],
+  "caption": "A rotina contábil de hoje foi construída em camadas.\n\n2005: o Ajuste SINIEF 07 institui a Nota Fiscal Eletrônica\n2007: o Decreto 6.022 cria o SPED, com Escrituração Contábil Digital, Escrituração Fiscal Digital e NF-e\n2026: as notas passam a trazer campos de CBS e IBS e o CNPJ alfanumérico começa a ser emitido\n\nCada passo aumentou o cruzamento de dados entre empresas, contadores e Fisco. Quem mantém a informação organizada atravessa a próxima mudança com menos retrabalho.\n\nQual dessas mudanças mais transformou sua rotina?\n\n#sped #nfe #digitalizacao #contabilidade #contador #escritoriocontabil",
+  "sources": "gov.br/sped (Modernização da relação Fisco-contribuinte), Decreto 6.022/2007, Baguete (Ajuste SINIEF 07/2005), Serpro, Agência Gov.",
+  "check": "Conferir a data de implantação da NF-e antes de citar 2005 como marco isolado."
+ },
+ {
+  "post": 19,
+  "date": "17/02",
+  "type": "static",
+  "images": [
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N19.jpg"
+  ],
+  "caption": "A Receita Federal reúne informações de várias bases: SPED, NF-e, EFD-Reinf, DCTFWeb, eSocial, movimentações financeiras e outras declarações. Com o cruzamento automático, uma nota fiscal cancelada que permanece na escrituração, um rendimento financeiro não informado ou uma diferença entre a folha e os débitos declarados podem gerar inconsistências.\n\nA boa notícia é que a maioria dessas divergências é evitável com conferência antes do envio.\n\nSeu escritório tem uma rotina de conciliação entre folha, notas e escrituração?\n\n#fiscalizacao #sped #receitafederal #contabilidade #contador #escritoriocontabil",
+  "sources": "Contábeis (Receita intensifica fiscalização eletrônica; 9 erros que expõem empresas), Jornal Contábil (11/2026), Contadores CNT (16/01/2026).",
+  "check": "Reler as notícias do dia sobre fiscalização antes de postar."
+ },
+ {
+  "post": 20,
+  "date": "19/02",
+  "type": "static",
+  "images": [
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N20.jpg"
+  ],
+  "caption": "Um dos conceitos que mais geram dúvida no dia a dia do cliente: a empresa pode ter lucro no resultado e pouco dinheiro no banco.\n\nIsso acontece porque a contabilidade registra receitas e despesas pelo regime de competência, quando o fato ocorre, e não quando o pagamento é recebido ou feito. Prazos de recebimento, estoques e investimentos explicam boa parte da diferença.\n\nQual explicação você usa para esclarecer isso ao cliente?\n\n#competencia #fluxodecaixa #contabilidade #contabilidade #contador #escritoriocontabil",
+  "sources": "Princípio da competência (Normas Brasileiras de Contabilidade, NBC TG Estrutura Conceitual).",
+  "check": "Conceito estável. Nada a conferir."
+ },
+ {
+  "post": 21,
+  "date": "22/02",
+  "type": "carousel",
+  "images": [
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N21a.jpg",
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N21b.jpg",
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N21c.jpg",
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N21d.jpg"
+  ],
+  "caption": "Quatro fatos que mostram como o Imposto de Renda mudou ao longo do tempo:\n\n• Nos primeiros anos, respondia por cerca de 3% da receita tributária da União\n• Em 1941, o Decreto-Lei 3.200 criou o chamado IR do solteiro, com adicional para solteiros e viúvos sem filhos maiores de 25 anos\n• Em 1943, chegou ao primeiro lugar na arrecadação\n• Na virada para os anos 1980, a Receita contratou uma campanha publicitária que fez do leão símbolo do imposto\n\nIntroduzido em 1922, o IR completou 100 anos em 2022.\n\nQual dessas você não conhecia?\n\n#imposto #irpf #historia #contabilidade #contador #escritoriocontabil",
+  "sources": "Contadores CNT (13/09/2022), Jornal Contábil (Você sabe por que o leão é o símbolo do IR), Agência Senado, Fenacon.",
+  "check": "Curiosidade histórica. Opcional: conferir a data exata da campanha do leão no livro da Receita."
+ },
+ {
+  "post": 22,
+  "date": "24/02",
+  "type": "static",
+  "images": [
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N22.jpg"
+  ],
+  "caption": "Na transição da reforma tributária, a alíquota do IPI é reduzida a zero a partir de 2027, com exceção da Zona Franca de Manaus. No mesmo período entram a CBS efetiva e o Imposto Seletivo para produtos específicos.\n\nPara indústrias e importadores, a revisão da classificação fiscal dos produtos passa a ser parte do planejamento de 2027.\n\nSeus clientes industriais já revisaram a classificação dos produtos?\n\n#ipi #reformatributaria #contabilidade #contador #escritoriocontabil",
+  "sources": "Contadores CNT (27/07/2026, cronograma), Jornal Contábil (cronograma da reforma até 2033).",
+  "check": "Conferir o texto da LC 214/2025 sobre IPI e Zona Franca antes de postar."
+ },
+ {
+  "post": 23,
+  "date": "26/02",
+  "type": "static",
+  "images": [
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N23.jpg"
+  ],
+  "caption": "A equação mais importante do balanço cabe numa linha: Ativo = Passivo + Patrimônio Líquido.\n\nTudo o que a empresa possui, como caixa, estoque e equipamentos, foi financiado por capital de terceiros, o passivo, ou pelos sócios, o patrimônio líquido. Se os dois lados não batem, há algo errado no registro.\n\nVocê explica esse conceito do mesmo jeito para todos os clientes ou adapta ao perfil?\n\n#balanco #contabilidade #contabilidade #contador #escritoriocontabil",
+  "sources": "Equação patrimonial (NBC TG Estrutura Conceitual).",
+  "check": "Conceito estável. Nada a conferir."
+ },
+ {
+  "post": 24,
+  "date": "01/03",
+  "type": "static",
+  "images": [
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N24.jpg"
+  ],
+  "caption": "A Lei Complementar 238/2026 prevê a remissão de créditos da União de responsabilidade de MEIs regularmente enquadrados, constituídos até 13 de outubro de 2026, inclusive os inscritos em Dívida Ativa. Os efeitos valem a partir de 1º de janeiro de 2027.\n\nHá condições, como manter em dia o DAS durante os primeiros seis meses de vigência da medida. A remissão não alcança ICMS nem ISS.\n\nPara o escritório, vale levantar quais clientes MEI podem ser beneficiados e orientar sobre as condições.\n\nVocê já fez esse levantamento?\n\n#mei #dividaativa #lc238 #contabilidade #contador #escritoriocontabil",
+  "sources": "Planalto (LC 238/2026), Legisweb (22/10/2026), Econet Editora (30/10/2026), APET.",
+  "check": "Ler a regulamentação e confirmar as condições atuais antes de postar."
+ },
+ {
+  "post": 25,
+  "date": "03/03",
+  "type": "static",
+  "images": [
+   "https://raw.githubusercontent.com/OtavioHerminio1/otavio.ribeiro/main/posts/N25.jpg"
+  ],
+  "caption": "Uma dúvida que chega aos escritórios com frequência desde a chegada do CNPJ alfanumérico: e a chave Pix?\n\nSegundo as perguntas e respostas divulgadas pela Receita, quem já usa CNPJ numérico continua com a mesma chave. Empresas que receberem CNPJ alfanumérico também poderão usá-lo como chave Pix.\n\nSalve para responder quando a pergunta aparecer.\n\n#cnpj #pix #receitafederal #contabilidade #contador #escritoriocontabil",
+  "sources": "Contadores CNT (CNPJ alfanumérico: 20 perguntas e respostas, 16/07/2026), Receita Federal.",
+  "check": "Confirmar se a Receita atualizou o FAQ do CNPJ alfanumérico antes de postar."
+ }
+]
